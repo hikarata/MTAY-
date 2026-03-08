@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MTAY</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:black;
+color:white;
+font-family:serif;
+overflow-x:hidden;
+}
+
+/* PRIMEIRA TELA */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.logo{
+
+font-size:12vw;
+
+letter-spacing:10px;
+
+}
+
+.tagline{
+
+margin-top:10px;
+
+font-size:20px;
+
+opacity:0.7;
+
+}
+
+/* BOTAO */
+
+.button-section{
+
+height:40vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+button{
+
+background:black;
+
+color:white;
+
+border:1px solid white;
+
+padding:20px 50px;
+
+font-size:20px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+background:white;
+
+color:black;
+
+}
+
+/* GALERIA */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+padding:40px;
+
+}
+
+.gallery img{
+
+width:100%;
+
+transition:0.4s;
+
+cursor:pointer;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.1);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<section class="hero">
+
+<h1 class="logo">MTAY</h1>
+
+<p class="tagline">MY TASTES ARE YOUNG</p>
+
+</section>
+
+
+<section class="button-section">
+
+<button id="seeButton">SEE MTAY</button>
+
+</section>
+
+
+<section id="gallery" class="gallery">
+
+<img src="images/img1.jpg">
+<img src="images/img2.jpg">
+<img src="images/img3.jpg">
+<img src="images/img4.jpg">
+<img src="https://functional-magenta-6kf6aiaanr.edgeone.app/IMG_1412.png">
+<img src="https://sparkling-indigo-pxugwizpo1.edgeone.app/IMG_1410.jpeg">
+<img src="https://ridiculous-blush-eg4vueme8k.edgeone.app/IMG_1302.jpeg">
+<img src="https://ibb.co/HTV6B4CD">
+<img src="https://ibb.co/mrdvbgPV">
+<img src="https://ibb.co/QF4zGhM9">
+<img src="https://ibb.co/dwQ85N5r">
+<img src="https://ibb.co/bMDVStR5">
+<img src="https://ibb.co/mVxf0TgB">
+<img src="https://ibb.co/whL0nC2C">
+<img src="https://ibb.co/LdmFq7Cj">
+<img src="https://ibb.co/S4TLP787">
+<img src="https://ibb.co/Xrcsc2xK">
+<img src="https://ibb.co/V07tYk94">
+
+</section>
+
+
+<script>
+
+const button = document.getElementById("seeButton")
+
+const gallery = document.getElementById("gallery")
+
+button.onclick = () => {
+
+gallery.scrollIntoView({
+
+behavior:"smooth"
+
+})
+
+}
+
+</script>
+
+</body>
+</html>
